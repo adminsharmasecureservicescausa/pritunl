@@ -1,13 +1,6 @@
 name: Hub Desc. Update
 
-on:
-  push:
-    branches:
-      - main
-    paths:
-      - README.md
-      - .github/workflows/hub-description.yml
-
+on: workflow_dispatch
 jobs:
   dockerHubDescription:
     runs-on: ubuntu-latest
